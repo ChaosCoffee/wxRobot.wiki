@@ -19,7 +19,8 @@ wxRobot
       |
       --config_default.py  
       |
-      --config_override.py  
+      --config_override.py
+  |  
   --data  #数据文件
       |
       --city.py  
