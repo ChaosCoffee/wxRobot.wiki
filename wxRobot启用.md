@@ -3,6 +3,10 @@
 ## 运行环境
 - python3
 
+## 准备
+- pip3 install itchat
+- pip3 install schedule  
+
 ## 启动命令
 当前目录下执行
 _python3 ./wx_robot.py_  
